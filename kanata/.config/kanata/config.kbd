@@ -40,7 +40,7 @@
 )
 
 (defsrc
-  a  s  d  f  j  k  l  ;
+  a  s  d  f  j  k  l  ;  caps
 )
 
 (defvar
@@ -64,9 +64,9 @@
   )
 )
 
-(deflayer base   @a-mod @s-mod @d-mod @f-mod @j-mod @k-mod @l-mod @semi-mod)
-(deflayer nomods a      s      d      f      j      k      l      ;)
-(deflayer games a      s      d      f      j      k      l      ;)
+(deflayer base   @a-mod @s-mod @d-mod @f-mod @j-mod @k-mod @l-mod @semi-mod lctl)
+(deflayer nomods a      s      d      f      j      k      l      ;      lctl)
+(deflayer games a      s      d      f      j      k      l      ;      lctl  )
 
 (deffakekeys
   to-base (layer-switch base)
